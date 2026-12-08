@@ -1,12 +1,12 @@
 {
   "channel": "release",
-  "versionCode": 27,
-  "versionName": "1.0.26",
-  "timestamp": 1796551390778,
-  "sha256": "6e884ddaec079e2b827cd6c67cfea53ef05af25c03ecc0d092bd2efc256dac5a",
-  "fileSize": 1476400,
+  "versionCode": 29,
+  "versionName": "1.0.28",
+  "timestamp": 1796720376067,
+  "sha256": "63d19a12cea9a9fdba962ff47b81fdb89b0cddfbd9875b9133adb7a8e8733007",
+  "fileSize": 1476512,
   "url": "https://raw.githubusercontent.com/mohannad-aldulaimi/adhkar-ota/refs/heads/main/app.bin",
-  "latestApkVersionCode": 1,
-  "apkVersionName": "1.0",
+  "latestApkVersionCode": 2,
+  "apkVersionName": "2.0",
   "apkDownloadUrl": "https://raw.githubusercontent.com/mohannad-aldulaimi/adhkar-ota/refs/heads/main/app-release.apk"
 }
